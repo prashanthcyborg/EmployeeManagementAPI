@@ -1,0 +1,12 @@
+# Normalize line endings: Git stores LF, checks out native on each platform.
+* text=auto
+
+# Force LF for shell scripts so they run on Linux CI runners.
+*.sh text eol=lf
+
+# Treat common binaries as binary (no EOL conversion / diffing).
+*.png binary
+*.jpg binary
+*.ico binary
+*.dll binary
+*.snk binary

@@ -1,0 +1,21 @@
+## .NET build artifacts
+bin/
+obj/
+*.user
+
+## Rider / VS
+.idea/
+.vs/
+
+## Local logs / runtime files
+*.log
+
+## Test output
+TestResults/
+*.trx
+
+## EF Core
+*.db
+
+## Secrets (never commit real secrets)
+appsettings.*.local.json
